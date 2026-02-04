@@ -1,0 +1,1000 @@
+TransactionID,TransactionDate,CampaignID,CampaignName,MarketingChannel,CustomerID,CustomerSegment,CustomerAge,CustomerIncome,IsDigitalUser,ProductCategory,ProductIDs,TotalAmount,Converted,OrderStatus,Month,Quarter,Year
+TXN0000000002,7/23/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000002,Middle_Income,48,32396759,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000005,10/24/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000005,Budget_Conscious,25,11188729,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000012,7/23/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000012,Young_Family,33,28063184,No,,,0,No,Not Converted,7,Q3,2023
+TXN0000000013,11/11/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000013,Young_Family,34,16321324,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000019,7/7/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000019,Young_Family,26,22434500,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000020,8/31/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000020,Young_Family,28,29506426,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000029,12/29/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000029,Affluent,53,133303777,No,,,0,No,Not Converted,12,Q4,2023
+TXN0000000030,12/7/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000030,Affluent,47,85810056,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000032,10/13/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000032,Middle_Income,45,25926120,Yes,Bathroom,B003:1,6800000,Yes,Completed,10,Q4,2023
+TXN0000000036,8/4/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000036,Middle_Income,45,40602414,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000042,12/10/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000042,Young_Family,27,17530518,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000053,9/9/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000053,Affluent,54,82730796,No,,,0,No,Not Converted,9,Q3,2023
+TXN0000000054,8/6/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000054,Middle_Income,43,45003642,No,,,0,No,Not Converted,8,Q3,2023
+TXN0000000056,9/7/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000056,Young_Family,32,24285735,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000057,9/15/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000057,Young_Family,30,17005795,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000060,12/15/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000060,Young_Family,32,16914064,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000062,11/1/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000062,Affluent,49,126320155,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000064,10/17/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000064,Middle_Income,42,33876980,No,,,0,No,Not Converted,10,Q4,2023
+TXN0000000065,9/30/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000065,Affluent,45,91286958,No,,,0,No,Not Converted,9,Q3,2023
+TXN0000000066,10/6/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000066,Middle_Income,37,45066780,Yes,Living_Room,L001:2,11000000,Yes,Completed,10,Q4,2023
+TXN0000000068,7/5/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000068,Budget_Conscious,37,8765396,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000069,12/4/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000069,Middle_Income,47,43458179,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000080,11/3/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000080,Budget_Conscious,23,10460947,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000081,7/4/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000081,Young_Family,31,25397014,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000085,7/14/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000085,Middle_Income,39,46080508,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000087,9/21/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000087,Budget_Conscious,31,14262593,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000093,8/30/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000093,Affluent,51,123076970,No,,,0,No,Not Converted,8,Q3,2023
+TXN0000000095,7/30/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000095,Young_Family,28,24837875,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000100,10/9/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000100,Middle_Income,45,37781030,No,,,0,No,Not Converted,10,Q4,2023
+TXN0000000107,11/13/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000105,Budget_Conscious,27,9201680,Yes,Storage,S001:1,850000,Yes,Completed,11,Q4,2023
+TXN0000000111,9/19/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000064,Middle_Income,42,33876980,No,,,0,No,Not Converted,9,Q3,2023
+TXN0000000116,12/24/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000112,Middle_Income,39,32927867,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000123,12/8/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000118,Young_Family,30,20204824,No,,,0,No,Not Converted,12,Q4,2023
+TXN0000000125,7/4/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000120,Budget_Conscious,37,9610656,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000129,10/16/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000123,Affluent,53,71751079,No,,,0,No,Not Converted,10,Q4,2023
+TXN0000000139,12/7/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000127,Young_Family,30,28648413,Yes,Storage,S002:1,1200000,Yes,Completed,12,Q4,2023
+TXN0000000143,11/25/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000131,Young_Family,29,20142147,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000144,12/28/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000132,Middle_Income,36,27517963,No,,,0,No,Not Converted,12,Q4,2023
+TXN0000000147,10/13/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000048,Affluent,40,83189803,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000148,8/8/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000135,Budget_Conscious,37,9679217,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000150,8/18/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000036,Middle_Income,45,40602414,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000157,11/6/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000143,Middle_Income,47,34980224,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000158,12/15/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000144,Middle_Income,45,49635655,No,,,0,No,Not Converted,12,Q4,2023
+TXN0000000161,11/12/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000101,Young_Family,33,27093686,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000162,10/16/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000147,Middle_Income,50,34588124,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000165,7/23/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000149,Middle_Income,36,26520128,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000167,11/3/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000085,Middle_Income,39,46080508,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000168,9/29/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000151,Budget_Conscious,40,12845548,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000172,10/13/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000077,Young_Family,25,27120596,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000173,12/24/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000155,Middle_Income,43,34656609,Yes,Living_Room,L002:2|L003:1,35710347.99,Yes,Completed,12,Q4,2023
+TXN0000000177,8/26/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000158,Middle_Income,36,30874199,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000178,10/24/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000146,Young_Family,27,28647893,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000180,12/12/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000160,Affluent,46,73554528,No,,,0,No,Not Converted,12,Q4,2023
+TXN0000000182,10/1/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000161,Budget_Conscious,40,8095929,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000188,12/19/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000167,Middle_Income,36,27315898,No,,,0,No,Not Converted,12,Q4,2023
+TXN0000000191,8/17/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000169,Affluent,49,112143331,No,,,0,No,Not Converted,8,Q3,2023
+TXN0000000192,10/10/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000170,Young_Family,26,15540516,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000201,10/17/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000178,Middle_Income,46,35348934,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000202,11/24/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000179,Budget_Conscious,35,8383488,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000203,7/20/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000180,Young_Family,28,23376888,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000207,10/21/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000182,Young_Family,35,22223819,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000208,9/16/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000183,Affluent,52,60605783,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000216,11/21/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000079,Middle_Income,44,32633172,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000219,11/5/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000043,Middle_Income,48,38068673,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000222,7/1/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000194,Budget_Conscious,31,14164572,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000231,9/7/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000203,Middle_Income,45,43785413,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000243,11/28/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000213,Budget_Conscious,40,10242636,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000251,11/17/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000219,Middle_Income,47,29467646,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000255,9/3/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000128,Affluent,50,91617680,No,,,0,No,Not Converted,9,Q3,2023
+TXN0000000265,11/24/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000096,Budget_Conscious,27,8922129,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000267,11/8/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000095,Young_Family,28,24837875,Yes,Kitchen,K004:1|K002:1,5000000,Yes,Completed,11,Q4,2023
+TXN0000000268,12/10/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000230,Young_Family,29,16743975,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000271,9/25/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000232,Affluent,52,144049798,No,,,0,No,Not Converted,9,Q3,2023
+TXN0000000272,7/27/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000233,Young_Family,26,17607356,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000273,8/1/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000234,Middle_Income,38,28034021,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000276,8/16/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000236,Young_Family,30,26513956,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000282,8/13/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000239,Young_Family,29,15982997,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000294,11/23/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000088,Budget_Conscious,39,11068343,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000304,9/22/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000255,Young_Family,26,16460078,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000308,11/7/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000259,Young_Family,35,16647814,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000309,11/25/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000260,Young_Family,35,16497984,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000311,9/13/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000185,Middle_Income,45,43986997,No,,,0,No,Not Converted,9,Q3,2023
+TXN0000000313,9/22/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000263,Middle_Income,44,25921085,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000315,11/9/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000265,Middle_Income,43,39220596,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000317,12/11/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000267,Budget_Conscious,30,10190659,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000321,11/11/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000270,Middle_Income,46,33742917,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000323,7/25/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000272,Young_Family,32,17402902,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000332,10/4/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000276,Middle_Income,48,28520337,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000336,11/17/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000024,Young_Family,26,15156287,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000341,11/18/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000282,Young_Family,33,27876995,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000342,9/12/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000283,Middle_Income,47,29988015,No,,,0,No,Not Converted,9,Q3,2023
+TXN0000000349,7/15/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000213,Budget_Conscious,40,10242636,No,,,0,No,Not Converted,7,Q3,2023
+TXN0000000352,10/29/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000212,Middle_Income,39,31933005,No,,,0,No,Not Converted,10,Q4,2023
+TXN0000000355,7/24/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000293,Young_Family,29,26465387,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000360,9/19/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000297,Young_Family,27,15670091,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000364,11/25/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000300,Middle_Income,38,37947847,Yes,Bathroom,B003:2|B004:1|B002:1,21300000,Yes,Completed,11,Q4,2023
+TXN0000000367,9/15/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000301,Middle_Income,42,33678785,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000376,8/15/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000309,Middle_Income,43,37062348,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000383,9/27/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000313,Middle_Income,47,46933703,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000384,12/28/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000314,Affluent,55,131095825,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000385,10/15/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000186,Budget_Conscious,30,12555271,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000402,12/28/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000326,Middle_Income,41,42372562,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000403,12/23/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000327,Young_Family,28,25173089,No,,,0,No,Not Converted,12,Q4,2023
+TXN0000000408,12/29/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000331,Young_Family,27,27518424,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000409,9/29/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000128,Affluent,50,91617680,No,,,0,No,Not Converted,9,Q3,2023
+TXN0000000423,8/29/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000340,Middle_Income,37,32065606,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000425,9/11/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000342,Middle_Income,39,29404928,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000426,11/30/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000343,Affluent,57,86562845,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000430,7/13/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000346,Middle_Income,47,33385122,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000431,9/3/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000347,Middle_Income,43,34552170,No,,,0,No,Not Converted,9,Q3,2023
+TXN0000000432,10/24/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000348,Young_Family,32,19565653,Yes,Kitchen,K003:1,3200000,Yes,Completed,10,Q4,2023
+TXN0000000433,10/3/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000349,Young_Family,25,18905912,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000441,7/11/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000355,Middle_Income,49,34238355,No,,,0,No,Not Converted,7,Q3,2023
+TXN0000000442,9/27/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000356,Middle_Income,47,49617468,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000445,8/15/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000107,Middle_Income,43,32233294,No,,,0,No,Not Converted,8,Q3,2023
+TXN0000000448,7/3/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000360,Middle_Income,38,46428675,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000452,8/8/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000354,Middle_Income,43,26325015,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000454,11/29/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000354,Middle_Income,43,26325015,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000460,11/25/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000367,Young_Family,29,17839632,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000470,11/16/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000371,Budget_Conscious,39,9105384,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000473,7/9/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000374,Young_Family,34,19477211,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000479,10/29/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000265,Middle_Income,43,39220596,No,,,0,No,Not Converted,10,Q4,2023
+TXN0000000483,7/3/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000158,Middle_Income,36,30874199,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000486,9/8/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000382,Affluent,60,124832912,No,,,0,No,Not Converted,9,Q3,2023
+TXN0000000489,10/27/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000141,Middle_Income,39,30744539,No,,,0,No,Not Converted,10,Q4,2023
+TXN0000000492,7/18/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000321,Young_Family,31,19325249,Yes,Kitchen,K007:1|K004:1,2300000,Yes,Completed,7,Q3,2023
+TXN0000000493,9/18/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000386,Affluent,56,123818891,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000498,9/1/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000389,Middle_Income,44,32252450,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000502,11/16/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000103,Middle_Income,48,49194781,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000505,12/13/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000015,Middle_Income,37,36344269,Yes,Bathroom,B001:1,18000000,Yes,Completed,12,Q4,2023
+TXN0000000509,12/26/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000395,Middle_Income,44,36697593,No,,,0,No,Not Converted,12,Q4,2023
+TXN0000000511,12/15/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000397,Young_Family,31,28158604,No,,,0,No,Not Converted,12,Q4,2023
+TXN0000000520,8/31/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000406,Middle_Income,46,26122794,No,,,0,No,Not Converted,8,Q3,2023
+TXN0000000523,12/6/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000409,Middle_Income,44,34704225,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000526,9/25/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000412,Affluent,45,120784933,No,,,0,No,Not Converted,9,Q3,2023
+TXN0000000535,10/11/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000421,Affluent,50,84539133,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000538,9/14/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000255,Young_Family,26,16460078,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000548,12/10/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000388,Middle_Income,38,35344207,No,,,0,No,Not Converted,12,Q4,2023
+TXN0000000549,9/7/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000052,Middle_Income,39,39612523,Yes,Bathroom,B004:1,3200000,Yes,Completed,9,Q3,2023
+TXN0000000552,11/5/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000121,Affluent,41,138842638,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000565,10/31/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000440,Middle_Income,41,47973551,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000567,12/9/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000245,Young_Family,32,17359604,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000570,7/3/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000443,Young_Family,26,17764318,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000575,10/20/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000363,Budget_Conscious,35,11494037,No,,,0,No,Not Converted,10,Q4,2023
+TXN0000000581,8/16/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000449,Affluent,46,53026428,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000587,11/6/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000453,Affluent,57,149301794,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000594,7/12/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000459,Affluent,56,121416669,No,,,0,No,Not Converted,7,Q3,2023
+TXN0000000598,11/5/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000463,Middle_Income,38,45192787,Yes,Bathroom,B001:1,18000000,Yes,Pending,11,Q4,2023
+TXN0000000599,12/23/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000464,Middle_Income,42,41941942,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000603,10/18/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000468,Middle_Income,49,32579054,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000618,11/3/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000479,Middle_Income,50,46321969,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000622,8/7/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000481,Middle_Income,49,33990438,No,,,0,No,Not Converted,8,Q3,2023
+TXN0000000623,9/4/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000482,Young_Family,29,29162017,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000624,10/21/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000483,Middle_Income,42,38618601,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000627,11/2/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000485,Affluent,53,98779318,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000629,11/17/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000487,Young_Family,31,28519778,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000630,10/9/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000488,Middle_Income,36,41453703,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000631,10/12/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000489,Affluent,51,113783187,No,,,0,No,Not Converted,10,Q4,2023
+TXN0000000634,9/19/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000491,Young_Family,28,19989928,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000635,10/8/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000492,Affluent,55,113228801,No,,,0,No,Not Converted,10,Q4,2023
+TXN0000000639,10/16/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000496,Young_Family,27,21601736,No,,,0,No,Not Converted,10,Q4,2023
+TXN0000000642,9/30/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000498,Young_Family,27,22236157,No,,,0,No,Not Converted,9,Q3,2023
+TXN0000000646,9/24/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000066,Middle_Income,37,45066780,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000647,9/27/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000502,Middle_Income,43,42346724,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000659,11/4/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000514,Affluent,49,126307568,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000661,7/6/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000427,Middle_Income,49,25550906,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000664,7/15/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000193,Young_Family,30,22385715,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000670,7/16/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000523,Middle_Income,42,44718554,No,,,0,No,Not Converted,7,Q3,2023
+TXN0000000674,8/21/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000265,Middle_Income,43,39220596,No,,,0,No,Not Converted,8,Q3,2023
+TXN0000000686,12/29/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000534,Young_Family,26,22528555,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000695,11/30/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000543,Young_Family,34,21872422,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000701,7/5/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000400,Middle_Income,41,47867908,No,,,0,No,Not Converted,7,Q3,2023
+TXN0000000711,12/28/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000552,Budget_Conscious,33,11244302,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000712,8/15/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000553,Middle_Income,46,31426065,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000715,8/22/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000555,Affluent,48,75749878,No,Living_Room,L004:1,2200000,Yes,Completed,8,Q3,2023
+TXN0000000716,11/27/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000556,Middle_Income,43,29084168,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000717,8/18/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000557,Young_Family,33,22530646,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000718,8/20/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000558,Budget_Conscious,24,10097019,Yes,Kitchen,K002:1,2906459.02,Yes,Pending,8,Q3,2023
+TXN0000000719,9/14/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000559,Young_Family,30,28967326,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000727,7/26/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000566,Affluent,55,143252004,No,,,0,No,Not Converted,7,Q3,2023
+TXN0000000729,9/2/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000567,Middle_Income,45,49833010,Yes,Bathroom,B001:1|B003:1,24800000,Yes,Completed,9,Q3,2023
+TXN0000000731,12/14/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000568,Affluent,46,52884611,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000735,10/14/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000570,Affluent,58,115631212,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000738,8/29/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000573,Middle_Income,47,44172008,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000739,10/30/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000574,Middle_Income,36,40611303,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000741,8/22/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000040,Middle_Income,45,39850299,No,,,0,No,Not Converted,8,Q3,2023
+TXN0000000746,12/14/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000579,Young_Family,31,27798357,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000748,7/12/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000581,Middle_Income,49,46441392,No,,,0,No,Not Converted,7,Q3,2023
+TXN0000000754,10/22/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000584,Middle_Income,46,48498723,No,,,0,No,Not Converted,10,Q4,2023
+TXN0000000755,7/3/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000585,Affluent,54,101628861,No,,,0,No,Not Converted,7,Q3,2023
+TXN0000000760,7/1/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000589,Young_Family,31,17826178,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000765,11/28/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000593,Young_Family,30,15201014,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000770,7/29/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000455,Middle_Income,50,43977534,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000775,7/26/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000601,Young_Family,26,21032783,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000778,7/14/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000603,Young_Family,30,23245225,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000780,12/23/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000605,Middle_Income,46,48369165,Yes,Living_Room,L002:1|L004:1,20200000,Yes,Completed,12,Q4,2023
+TXN0000000781,9/25/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000606,Middle_Income,39,33532490,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000784,10/3/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000609,Middle_Income,47,48454849,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000790,9/3/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000615,Budget_Conscious,34,13123837,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000793,11/30/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000497,Young_Family,31,27974816,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000797,10/15/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000488,Middle_Income,36,41453703,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000798,8/18/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000621,Budget_Conscious,24,13402150,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000807,7/20/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000590,Affluent,54,143515177,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000818,8/9/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000637,Budget_Conscious,28,12964236,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000821,10/4/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000562,Affluent,59,63593293,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000822,12/8/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000232,Affluent,52,144049798,No,,,0,No,Not Converted,12,Q4,2023
+TXN0000000824,12/24/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000640,Middle_Income,43,45383208,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000827,7/7/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000643,Middle_Income,49,41852017,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000835,7/22/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000651,Young_Family,27,21890722,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000837,12/29/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000204,Middle_Income,41,40085234,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000838,12/6/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000653,Budget_Conscious,28,12020617,No,,,0,No,Not Converted,12,Q4,2023
+TXN0000000845,10/3/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000660,Middle_Income,48,33286892,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000846,11/26/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000661,Young_Family,34,16690500,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000858,8/14/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000645,Budget_Conscious,38,14130372,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000863,12/13/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000143,Middle_Income,47,34980224,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000864,9/7/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000673,Young_Family,35,24120311,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000873,12/24/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000682,Middle_Income,39,34888400,Yes,Bathroom,B002:1,4500000,Yes,Completed,12,Q4,2023
+TXN0000000876,7/6/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000541,Young_Family,26,29603334,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000881,12/10/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000555,Affluent,48,75749878,No,,,0,No,Not Converted,12,Q4,2023
+TXN0000000882,11/13/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000034,Young_Family,35,20539837,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000884,12/31/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000689,Budget_Conscious,25,10779298,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000888,11/13/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000692,Middle_Income,37,41740717,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000889,12/28/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000472,Budget_Conscious,38,10339504,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000903,8/10/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000701,Young_Family,35,24677709,No,,,0,No,Not Converted,8,Q3,2023
+TXN0000000912,11/22/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000708,Middle_Income,38,48824480,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000913,7/28/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000012,Young_Family,33,28063184,No,,,0,No,Not Converted,7,Q3,2023
+TXN0000000917,8/1/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000710,Middle_Income,35,38882982,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000923,7/30/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000715,Budget_Conscious,36,11554566,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000927,8/6/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000285,Budget_Conscious,22,8861034,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000928,11/24/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000506,Middle_Income,35,34538895,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000934,12/4/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000721,Middle_Income,47,34056745,No,,,0,No,Not Converted,12,Q4,2023
+TXN0000000936,11/26/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000723,Affluent,42,85408251,No,,,0,No,Not Converted,11,Q4,2023
+TXN0000000937,7/30/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000507,Young_Family,35,23050632,Yes,,,0,No,Not Converted,7,Q3,2023
+TXN0000000945,8/20/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000728,Affluent,52,102601013,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000946,12/22/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000729,Middle_Income,44,49625002,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000948,9/28/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000010,Middle_Income,35,47826523,No,,,0,No,Not Converted,9,Q3,2023
+TXN0000000950,12/10/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000732,Middle_Income,43,47260296,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000951,12/8/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000733,Affluent,59,115009006,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000952,9/8/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000734,Middle_Income,48,37060131,Yes,,,0,No,Not Converted,9,Q3,2023
+TXN0000000954,10/10/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000533,Middle_Income,41,28114507,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000955,12/22/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000736,Young_Family,32,26501229,Yes,,,0,No,Not Converted,12,Q4,2023
+TXN0000000956,10/23/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000465,Budget_Conscious,25,9795291,No,,,0,No,Not Converted,10,Q4,2023
+TXN0000000957,11/10/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000737,Young_Family,25,15837217,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000963,9/6/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,TikTok,CUST0000741,Middle_Income,44,26796370,No,,,0,No,Not Converted,9,Q3,2023
+TXN0000000974,7/4/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000751,Middle_Income,43,29342680,No,,,0,No,Not Converted,7,Q3,2023
+TXN0000000982,11/2/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000757,Young_Family,25,25091320,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000987,8/19/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Facebook Ads,CUST0000762,Middle_Income,44,32642194,Yes,,,0,No,Not Converted,8,Q3,2023
+TXN0000000990,8/21/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000764,Middle_Income,36,25499912,No,,,0,No,Not Converted,8,Q3,2023
+TXN0000000991,10/17/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000765,Young_Family,35,29938847,Yes,,,0,No,Not Converted,10,Q4,2023
+TXN0000000993,11/6/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000766,Budget_Conscious,31,13483162,Yes,Kitchen,K002:2,7000000,Yes,Completed,11,Q4,2023
+TXN0000000994,10/14/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Google Ads,CUST0000767,Young_Family,33,18867751,Yes,Kitchen,K003:1,3200000,Yes,Completed,10,Q4,2023
+TXN0000000997,11/9/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000769,Young_Family,25,25212950,Yes,,,0,No,Not Converted,11,Q4,2023
+TXN0000000999,9/24/2023,DIGITAL_2023H2,Digital Marketing Campaign Phase 1,Zalo,CUST0000771,Young_Family,28,17212456,No,,,0,No,Not Converted,9,Q3,2023
+TXN0000000001,10/16/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000001,Young_Family,28,18744854,Yes,Kitchen,K001:1,2500000,Yes,Completed,10,Q4,2024
+TXN0000000004,7/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000004,Young_Family,26,24261704,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000006,12/19/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000006,Budget_Conscious,27,12480690,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000008,10/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000008,Middle_Income,42,49997682,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000010,4/24/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000010,Middle_Income,35,47826523,No,,,0,No,Not Converted,4,Q2,2024
+TXN0000000014,7/16/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000014,Young_Family,34,22099076,No,,,0,No,Not Converted,7,Q3,2024
+TXN0000000015,6/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000015,Middle_Income,37,36344269,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000017,4/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000017,Affluent,43,138447167,No,,,0,No,Not Converted,4,Q2,2024
+TXN0000000018,10/23/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000018,Young_Family,30,28431713,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000021,4/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000021,Young_Family,33,26104357,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000022,7/9/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000022,Young_Family,25,24800873,Yes,Kitchen,K002:1|K007:1|K008:1,11800000,Yes,Completed,7,Q3,2024
+TXN0000000024,10/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000024,Young_Family,26,15156287,Yes,Kitchen,K005:1,7763537.37,Yes,Completed,10,Q4,2024
+TXN0000000025,3/24/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000025,Affluent,59,137775215,No,,,0,No,Not Converted,3,Q1,2024
+TXN0000000026,7/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000026,Young_Family,28,27039534,Yes,Storage,S001:1,850000,Yes,Completed,7,Q3,2024
+TXN0000000028,1/14/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000028,Middle_Income,39,26403543,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000031,4/16/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000031,Young_Family,28,18740036,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000033,3/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000033,Middle_Income,47,44347084,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000034,11/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000034,Young_Family,35,20539837,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000035,12/14/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000035,Young_Family,31,26155664,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000037,11/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000037,Middle_Income,42,47575276,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000038,9/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000038,Affluent,53,134525678,No,,,0,No,Not Converted,9,Q3,2024
+TXN0000000041,5/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000041,Middle_Income,43,42491919,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000043,4/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000043,Middle_Income,48,38068673,No,,,0,No,Not Converted,4,Q2,2024
+TXN0000000044,2/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000044,Affluent,53,122238741,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000045,2/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000045,Young_Family,31,27149747,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000047,1/24/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000047,Young_Family,31,19232413,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000049,7/31/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000049,Budget_Conscious,30,14433207,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000050,8/12/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000050,Middle_Income,47,48991912,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000051,9/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000051,Affluent,58,55512205,Yes,Living_Room,L003:1,6500000,Yes,Completed,9,Q3,2024
+TXN0000000052,1/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000052,Middle_Income,39,39612523,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000055,2/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000055,Middle_Income,50,46672904,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000058,8/26/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000058,Budget_Conscious,31,8843274,Yes,Storage,S003:1,1500000,Yes,Cancelled,8,Q3,2024
+TXN0000000059,7/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000059,Young_Family,35,29570361,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000061,7/30/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000061,Budget_Conscious,29,8993643,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000070,2/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000070,Affluent,40,138269682,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000071,5/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000071,Middle_Income,41,33960920,Yes,Living_Room,L004:1|L001:1,7700000,Yes,Completed,5,Q2,2024
+TXN0000000072,2/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000072,Young_Family,26,22741810,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000073,5/9/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000073,Budget_Conscious,39,9213344,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000074,6/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000074,Young_Family,29,29050514,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000075,7/19/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000075,Affluent,50,75320492,No,,,0,No,Not Converted,7,Q3,2024
+TXN0000000076,4/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000076,Middle_Income,47,47269701,No,,,0,No,Not Converted,4,Q2,2024
+TXN0000000077,3/26/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000077,Young_Family,25,27120596,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000078,12/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000078,Middle_Income,45,47627682,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000082,11/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000082,Young_Family,29,26368424,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000083,4/12/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000083,Affluent,52,114855088,Yes,Living_Room,L003:1,6500000,Yes,Completed,4,Q2,2024
+TXN0000000084,12/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000084,Affluent,59,116669607,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000088,11/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000088,Budget_Conscious,39,11068343,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000089,11/19/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000089,Middle_Income,47,46426157,No,,,0,No,Not Converted,11,Q4,2024
+TXN0000000090,7/28/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000090,Young_Family,35,16060605,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000094,4/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000094,Young_Family,35,25018446,No,,,0,No,Not Converted,4,Q2,2024
+TXN0000000099,5/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000099,Affluent,43,115802771,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000101,12/19/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000101,Young_Family,33,27093686,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000102,2/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000055,Middle_Income,50,46672904,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000103,4/30/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000102,Young_Family,26,22245685,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000104,2/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000103,Middle_Income,48,49194781,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000106,3/15/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000104,Affluent,59,132352411,No,,,0,No,Not Converted,3,Q1,2024
+TXN0000000109,3/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000107,Middle_Income,43,32233294,No,,,0,No,Not Converted,3,Q1,2024
+TXN0000000110,8/30/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000108,Middle_Income,36,32399370,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000112,5/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000109,Middle_Income,46,27418452,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000113,8/12/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000110,Middle_Income,48,34714518,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000114,12/7/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000109,Middle_Income,46,27418452,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000115,2/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000111,Affluent,47,94703713,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000117,11/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000113,Young_Family,35,23289908,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000118,4/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000114,Middle_Income,43,44844754,Yes,Living_Room,L001:1,4511993.72,Yes,Completed,4,Q2,2024
+TXN0000000119,9/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000115,Middle_Income,36,40090558,No,,,0,No,Not Converted,9,Q3,2024
+TXN0000000121,6/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000048,Affluent,40,83189803,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000124,1/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000119,Middle_Income,39,47485375,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000126,7/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000121,Affluent,41,138842638,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000127,10/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000057,Young_Family,30,17005795,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000128,9/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000122,Young_Family,32,18925917,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000130,7/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000124,Budget_Conscious,38,9045872,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000133,4/28/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000091,Young_Family,26,18939290,No,Storage,S001:1,850000,Yes,Pending,4,Q2,2024
+TXN0000000134,9/15/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000037,Middle_Income,42,47575276,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000135,9/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000116,Middle_Income,45,48968452,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000137,1/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000126,Young_Family,33,28193809,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000138,1/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000101,Young_Family,33,27093686,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000142,5/23/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000130,Middle_Income,43,27771982,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000149,11/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000136,Budget_Conscious,33,13952057,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000151,4/23/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000137,Affluent,59,61571646,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000154,6/15/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000140,Affluent,48,76347197,No,,,0,No,Not Converted,6,Q2,2024
+TXN0000000155,5/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000141,Middle_Income,39,30744539,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000156,10/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000142,Affluent,46,126790955,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000160,3/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000146,Young_Family,27,28647893,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000163,2/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000148,Middle_Income,41,37164279,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000164,9/30/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000025,Affluent,59,137775215,No,,,0,No,Not Converted,9,Q3,2024
+TXN0000000166,6/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000150,Young_Family,30,17726331,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000169,11/28/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000152,Young_Family,26,18200829,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000170,9/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000153,Budget_Conscious,23,13920471,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000174,7/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000156,Young_Family,29,17303058,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000176,5/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000074,Young_Family,29,29050514,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000184,5/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000163,Young_Family,34,21268384,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000185,12/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000164,Middle_Income,38,27072256,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000186,11/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000165,Young_Family,26,23562677,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000189,10/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000168,Budget_Conscious,35,11141205,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000190,11/8/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000090,Young_Family,35,16060605,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000197,7/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000175,Middle_Income,44,48742337,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000199,1/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000177,Middle_Income,37,31313712,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000204,5/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000181,Middle_Income,46,30679614,Yes,Bathroom,B005:1|B001:1|B003:1,27300000,Yes,Completed,5,Q2,2024
+TXN0000000205,12/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000117,Affluent,42,94250344,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000206,11/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000142,Affluent,46,126790955,No,,,0,No,Not Converted,11,Q4,2024
+TXN0000000212,12/30/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000187,Affluent,49,71803703,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000213,12/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000188,Middle_Income,46,26801753,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000214,2/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000189,Budget_Conscious,30,14572878,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000215,11/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000190,Middle_Income,44,33269482,No,,,0,No,Not Converted,11,Q4,2024
+TXN0000000217,3/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000191,Middle_Income,48,28465935,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000220,1/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000161,Budget_Conscious,40,8095929,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000221,2/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000193,Young_Family,30,22385715,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000223,2/7/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000195,Middle_Income,41,44871841,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000224,12/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000196,Young_Family,31,26290691,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000225,1/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000197,Young_Family,32,24768433,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000226,7/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000198,Middle_Income,38,33329249,No,,,0,No,Not Converted,7,Q3,2024
+TXN0000000227,10/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000199,Middle_Income,45,39443691,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000228,12/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000200,Middle_Income,47,40537822,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000230,3/24/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000202,Middle_Income,37,35075190,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000232,3/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000204,Middle_Income,41,40085234,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000234,10/16/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000206,Young_Family,31,24848304,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000235,8/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000031,Young_Family,28,18740036,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000236,6/7/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000207,Middle_Income,47,39194826,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000237,4/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000208,Middle_Income,35,41260777,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000238,3/30/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000008,Middle_Income,42,49997682,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000240,1/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000210,Middle_Income,49,43332573,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000242,12/28/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000212,Middle_Income,39,31933005,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000245,10/9/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000214,Young_Family,32,16266952,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000246,1/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000215,Middle_Income,35,49586138,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000247,3/15/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000216,Affluent,50,88063218,Yes,Living_Room,L001:1|L005:1,27500000,Yes,Completed,3,Q1,2024
+TXN0000000249,11/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000218,Budget_Conscious,34,13247949,Yes,Kitchen,K002:1,3500000,Yes,Completed,11,Q4,2024
+TXN0000000250,11/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000088,Budget_Conscious,39,11068343,Yes,Kitchen,K008:1,7500000,Yes,Completed,11,Q4,2024
+TXN0000000254,9/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000222,Middle_Income,35,47092418,No,,,0,No,Not Converted,9,Q3,2024
+TXN0000000256,8/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000223,Middle_Income,40,40804628,No,,,0,No,Not Converted,8,Q3,2024
+TXN0000000258,7/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000022,Young_Family,25,24800873,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000262,3/15/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000183,Affluent,52,60605783,Yes,Living_Room,L003:2,13000000,Yes,Completed,3,Q1,2024
+TXN0000000264,1/8/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000220,Middle_Income,39,38814691,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000274,12/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000235,Young_Family,33,15821255,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000275,7/23/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000119,Middle_Income,39,47485375,No,,,0,No,Not Converted,7,Q3,2024
+TXN0000000277,10/23/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000232,Affluent,52,144049798,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000278,8/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000237,Middle_Income,50,25989261,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000279,4/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000159,Affluent,46,65119192,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000281,1/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000238,Affluent,57,115052579,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000283,11/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000240,Young_Family,25,27818627,No,,,0,No,Not Converted,11,Q4,2024
+TXN0000000284,8/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000241,Young_Family,30,24924771,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000285,5/19/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000010,Middle_Income,35,47826523,No,Bathroom,B002:1,4500000,Yes,Completed,5,Q2,2024
+TXN0000000287,6/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000242,Affluent,51,144561490,No,,,0,No,Not Converted,6,Q2,2024
+TXN0000000289,1/23/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000244,Young_Family,27,17981450,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000290,9/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000245,Young_Family,32,17359604,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000293,1/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000247,Young_Family,34,25921456,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000299,11/7/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000251,Young_Family,31,18101792,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000300,4/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000252,Young_Family,34,16034137,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000301,8/26/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000100,Middle_Income,45,37781030,No,,,0,No,Not Converted,8,Q3,2024
+TXN0000000305,9/30/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000256,Middle_Income,38,38906379,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000306,7/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000257,Affluent,48,101411224,No,,,0,No,Not Converted,7,Q3,2024
+TXN0000000307,9/15/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000258,Middle_Income,47,36123095,No,,,0,No,Not Converted,9,Q3,2024
+TXN0000000312,10/12/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000262,Budget_Conscious,29,11124477,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000314,2/24/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000264,Middle_Income,35,40908062,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000316,6/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000266,Affluent,43,50986174,No,,,0,No,Not Converted,6,Q2,2024
+TXN0000000318,9/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000268,Middle_Income,39,49202248,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000320,7/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000066,Middle_Income,37,45066780,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000322,9/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000271,Young_Family,33,17010177,No,,,0,No,Not Converted,9,Q3,2024
+TXN0000000325,3/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000273,Middle_Income,50,37861964,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000326,10/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000177,Middle_Income,37,31313712,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000328,5/16/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000207,Middle_Income,47,39194826,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000330,9/30/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000274,Young_Family,35,16813842,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000333,9/15/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000268,Middle_Income,39,49202248,Yes,Living_Room,L003:1|L002:2,42500000,Yes,Completed,9,Q3,2024
+TXN0000000334,11/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000253,Middle_Income,36,41847729,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000335,10/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000277,Young_Family,29,19431282,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000337,3/24/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000278,Budget_Conscious,24,11125781,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000338,1/30/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000279,Middle_Income,48,46771675,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000340,12/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000281,Affluent,44,114837853,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000343,4/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000284,Affluent,42,115987872,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000344,1/23/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000236,Young_Family,30,26513956,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000346,11/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000286,Middle_Income,46,26821173,No,,,0,No,Not Converted,11,Q4,2024
+TXN0000000347,11/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000287,Middle_Income,38,47109359,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000350,5/31/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000289,Young_Family,33,27351620,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000353,10/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000291,Middle_Income,39,48836949,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000354,11/14/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000292,Middle_Income,44,39172934,No,,,0,No,Not Converted,11,Q4,2024
+TXN0000000356,4/8/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000294,Young_Family,33,29509632,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000358,10/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000296,Middle_Income,41,49324094,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000361,7/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000298,Middle_Income,45,42629333,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000362,2/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000110,Middle_Income,48,34714518,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000363,9/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000299,Middle_Income,35,28849429,No,,,0,No,Not Converted,9,Q3,2024
+TXN0000000370,2/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000304,Affluent,49,135100169,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000372,10/23/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000095,Young_Family,28,24837875,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000373,8/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000306,Affluent,57,111909967,No,,,0,No,Not Converted,8,Q3,2024
+TXN0000000374,8/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000307,Middle_Income,39,47524941,No,,,0,No,Not Converted,8,Q3,2024
+TXN0000000375,4/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000308,Young_Family,34,17556763,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000377,5/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000042,Young_Family,27,17530518,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000378,10/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000010,Middle_Income,35,47826523,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000379,7/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000310,Affluent,60,69949181,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000380,2/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000123,Affluent,53,71751079,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000381,8/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000311,Middle_Income,50,37039180,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000382,11/15/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000312,Young_Family,30,21511121,Yes,Kitchen,K006:2,5600000,Yes,Completed,11,Q4,2024
+TXN0000000386,5/8/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000315,Middle_Income,40,46718415,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000388,2/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000316,Middle_Income,35,49144000,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000389,5/8/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000317,Young_Family,34,17394312,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000390,9/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000198,Middle_Income,38,33329249,No,,,0,No,Not Converted,9,Q3,2024
+TXN0000000391,5/31/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000318,Middle_Income,38,30953300,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000392,7/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000319,Affluent,60,107914523,No,,,0,No,Not Converted,7,Q3,2024
+TXN0000000393,5/8/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000320,Affluent,58,149508223,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000395,1/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000322,Middle_Income,45,38718564,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000396,7/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000323,Middle_Income,43,47837337,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000397,1/15/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000324,Middle_Income,44,44382756,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000398,12/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000261,Young_Family,31,17275826,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000399,10/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000075,Affluent,50,75320492,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000401,9/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000123,Affluent,53,71751079,No,,,0,No,Not Converted,9,Q3,2024
+TXN0000000404,6/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000151,Budget_Conscious,40,12845548,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000405,8/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000328,Young_Family,31,24448401,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000410,11/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000278,Budget_Conscious,24,11125781,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000411,8/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000332,Affluent,56,87616749,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000412,7/7/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000333,Young_Family,35,28017508,Yes,Storage,S001:1,850000,Yes,Completed,7,Q3,2024
+TXN0000000413,9/19/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000135,Budget_Conscious,37,9679217,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000414,5/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000334,Middle_Income,46,37249984,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000415,12/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000139,Middle_Income,36,29166155,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000417,7/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000051,Affluent,58,55512205,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000418,10/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000335,Young_Family,29,21055937,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000419,11/26/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000336,Budget_Conscious,40,13451466,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000420,4/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000337,Affluent,49,112243750,No,,,0,No,Not Converted,4,Q2,2024
+TXN0000000421,9/19/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000338,Middle_Income,37,27654555,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000422,9/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000339,Middle_Income,49,37185789,No,,,0,No,Not Converted,9,Q3,2024
+TXN0000000427,10/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000344,Affluent,60,135836028,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000428,1/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000006,Budget_Conscious,27,12480690,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000429,12/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000345,Budget_Conscious,37,10513315,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000434,5/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000350,Budget_Conscious,23,10770326,Yes,Storage,S004:1,450000,Yes,Completed,5,Q2,2024
+TXN0000000435,1/26/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000128,Affluent,50,91617680,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000437,7/16/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000352,Middle_Income,44,31668058,Yes,Bathroom,B002:1|B004:1|B005:2,12700000,Yes,Completed,7,Q3,2024
+TXN0000000438,12/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000353,Middle_Income,37,33345734,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000439,12/19/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000250,Middle_Income,50,30153623,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000440,12/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000354,Middle_Income,43,26325015,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000443,11/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000357,Budget_Conscious,28,12396215,Yes,Kitchen,K006:1,2309218.79,Yes,Completed,11,Q4,2024
+TXN0000000446,3/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000359,Affluent,41,132803389,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000449,5/31/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000308,Young_Family,34,17556763,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000450,3/16/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000361,Affluent,47,125584002,No,,,0,No,Not Converted,3,Q1,2024
+TXN0000000451,2/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000146,Young_Family,27,28647893,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000456,1/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000364,Young_Family,30,24058517,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000457,9/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000222,Middle_Income,35,47092418,No,,,0,No,Not Converted,9,Q3,2024
+TXN0000000458,8/8/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000365,Middle_Income,43,27854777,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000459,10/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000366,Middle_Income,42,33130745,Yes,Living_Room,L005:1,22000000,Yes,Completed,10,Q4,2024
+TXN0000000461,1/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000368,Young_Family,26,16885284,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000463,9/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000358,Young_Family,26,15533803,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000465,11/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000150,Young_Family,30,17726331,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000466,6/28/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000235,Young_Family,33,15821255,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000467,2/7/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000351,Middle_Income,50,38056799,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000468,5/28/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000132,Middle_Income,36,27517963,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000469,2/7/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000196,Young_Family,31,26290691,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000471,6/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000372,Budget_Conscious,26,13504870,No,,,0,No,Not Converted,6,Q2,2024
+TXN0000000474,12/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000310,Affluent,60,69949181,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000476,3/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000375,Affluent,50,111410640,No,,,0,No,Not Converted,3,Q1,2024
+TXN0000000477,2/8/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000376,Middle_Income,36,42470084,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000481,12/30/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000379,Affluent,42,83565477,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000488,3/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000383,Budget_Conscious,31,13126192,Yes,Kitchen,K006:1|K001:1,5014753.56,Yes,Completed,3,Q1,2024
+TXN0000000491,8/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000385,Budget_Conscious,26,13153037,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000494,8/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000090,Young_Family,35,16060605,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000495,10/23/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000236,Young_Family,30,26513956,Yes,Storage,S004:1|S003:1,1950000,Yes,Completed,10,Q4,2024
+TXN0000000496,8/14/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000387,Middle_Income,46,27221740,No,,,0,No,Not Converted,8,Q3,2024
+TXN0000000500,6/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000390,Young_Family,26,28793195,No,,,0,No,Not Converted,6,Q2,2024
+TXN0000000501,6/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000391,Young_Family,25,26526825,Yes,Storage,S001:1,850000,Yes,Completed,6,Q2,2024
+TXN0000000503,11/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000141,Middle_Income,39,30744539,No,,,0,No,Not Converted,11,Q4,2024
+TXN0000000504,7/16/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000361,Affluent,47,125584002,No,,,0,No,Not Converted,7,Q3,2024
+TXN0000000506,10/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000392,Affluent,59,97731087,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000507,12/16/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000393,Middle_Income,49,40788899,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000508,2/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000394,Young_Family,30,28233510,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000510,10/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000396,Young_Family,32,21724584,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000512,12/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000398,Middle_Income,49,35917877,Yes,Bathroom,B004:1,3200000,Yes,Completed,12,Q4,2024
+TXN0000000513,1/24/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000399,Young_Family,25,16518891,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000514,2/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000400,Middle_Income,41,47867908,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000515,9/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000401,Budget_Conscious,26,10467799,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000517,5/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000403,Young_Family,30,29092235,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000519,4/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000405,Middle_Income,49,37908883,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000522,7/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000408,Affluent,41,96109986,No,,,0,No,Not Converted,7,Q3,2024
+TXN0000000524,8/9/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000410,Young_Family,34,15457985,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000525,9/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000411,Young_Family,25,27439117,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000527,2/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000413,Affluent,54,147441948,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000530,3/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000416,Middle_Income,43,36239641,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000531,11/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000417,Middle_Income,41,42446704,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000534,10/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000420,Middle_Income,38,48342262,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000537,7/7/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000423,Affluent,60,64260594,No,,,0,No,Not Converted,7,Q3,2024
+TXN0000000539,2/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000424,Middle_Income,50,41043696,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000540,7/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000425,Budget_Conscious,31,11360600,Yes,Kitchen,K006:1,2800000,Yes,Completed,7,Q3,2024
+TXN0000000543,5/26/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000427,Middle_Income,49,25550906,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000544,10/31/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000428,Middle_Income,39,49865562,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000545,9/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000429,Young_Family,27,15241008,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000546,8/28/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000430,Young_Family,26,23340683,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000547,11/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000351,Middle_Income,50,38056799,No,,,0,No,Not Converted,11,Q4,2024
+TXN0000000550,8/30/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000431,Affluent,55,142926762,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000553,4/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000432,Affluent,48,57122803,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000556,11/24/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000434,Affluent,43,93772726,Yes,Living_Room,L004:1|L002:1,19946164.53,Yes,Completed,11,Q4,2024
+TXN0000000557,1/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000435,Young_Family,35,21016144,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000559,7/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000268,Middle_Income,39,49202248,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000560,3/14/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000168,Budget_Conscious,35,11141205,No,,,0,No,Not Converted,3,Q1,2024
+TXN0000000561,3/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000241,Young_Family,30,24924771,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000562,12/14/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000437,Affluent,47,61152355,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000564,2/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000439,Young_Family,35,22789590,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000568,3/9/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000177,Middle_Income,37,31313712,No,,,0,No,Not Converted,3,Q1,2024
+TXN0000000569,6/28/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000442,Middle_Income,44,40165877,No,,,0,No,Not Converted,6,Q2,2024
+TXN0000000571,10/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000444,Young_Family,35,24083771,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000573,11/12/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000446,Middle_Income,49,40368167,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000574,1/16/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000447,Budget_Conscious,23,9244352,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000576,8/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000095,Young_Family,28,24837875,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000577,4/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000155,Middle_Income,43,34656609,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000578,4/14/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000448,Budget_Conscious,39,12256455,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000579,3/28/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000246,Affluent,50,109945655,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000580,2/16/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000183,Affluent,52,60605783,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000582,9/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000342,Middle_Income,39,29404928,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000583,1/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000450,Young_Family,29,22475525,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000584,3/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000451,Young_Family,31,27223972,No,,,0,No,Not Converted,3,Q1,2024
+TXN0000000585,6/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000303,Young_Family,31,21628900,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000586,7/23/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000452,Middle_Income,39,31685974,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000588,10/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000454,Middle_Income,44,38997458,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000592,9/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000457,Affluent,50,141934734,No,,,0,No,Not Converted,9,Q3,2024
+TXN0000000604,5/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000469,Budget_Conscious,22,13655254,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000605,2/9/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000470,Middle_Income,38,49878334,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000606,9/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000471,Affluent,47,107002833,No,,,0,No,Not Converted,9,Q3,2024
+TXN0000000607,9/9/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000472,Budget_Conscious,38,10339504,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000608,10/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000378,Young_Family,33,17270069,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000609,1/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000473,Middle_Income,44,45869741,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000610,5/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000474,Middle_Income,35,26060270,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000613,1/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000477,Middle_Income,44,35753617,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000614,10/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000177,Middle_Income,37,31313712,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000615,10/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000353,Middle_Income,37,33345734,Yes,Living_Room,L002:1,18000000,Yes,Completed,10,Q4,2024
+TXN0000000616,8/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000478,Middle_Income,35,48352491,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000619,8/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000381,Middle_Income,41,44758940,No,,,0,No,Not Converted,8,Q3,2024
+TXN0000000620,6/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000408,Affluent,41,96109986,No,,,0,No,Not Converted,6,Q2,2024
+TXN0000000621,7/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000480,Young_Family,29,25485153,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000625,7/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000484,Budget_Conscious,23,9694419,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000628,5/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000486,Budget_Conscious,40,14502143,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000632,11/9/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000470,Middle_Income,38,49878334,No,,,0,No,Not Converted,11,Q4,2024
+TXN0000000633,12/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000490,Middle_Income,38,42948624,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000636,6/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000493,Young_Family,33,27377987,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000637,10/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000494,Young_Family,35,20126237,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000638,12/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000495,Middle_Income,49,41051281,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000640,12/19/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000317,Young_Family,34,17394312,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000641,8/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000497,Young_Family,31,27974816,No,,,0,No,Not Converted,8,Q3,2024
+TXN0000000644,4/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000500,Young_Family,31,26523471,Yes,Storage,S003:1|S001:1,2350000,Yes,Cancelled,4,Q2,2024
+TXN0000000645,11/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000501,Budget_Conscious,23,8044971,Yes,Kitchen,K006:1|K002:1|K005:1,13469424.14,Yes,Completed,11,Q4,2024
+TXN0000000648,11/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000503,Middle_Income,41,29986886,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000649,3/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000504,Young_Family,32,15684371,Yes,Storage,S002:1,1200000,Yes,Completed,3,Q1,2024
+TXN0000000651,5/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000506,Middle_Income,35,34538895,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000653,4/8/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000508,Young_Family,34,17169632,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000654,7/14/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000509,Budget_Conscious,34,10140469,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000655,2/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000510,Young_Family,35,17585950,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000656,1/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000511,Middle_Income,41,41429022,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000657,3/8/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000512,Affluent,53,134649276,No,,,0,No,Not Converted,3,Q1,2024
+TXN0000000658,10/24/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000513,Middle_Income,48,27656944,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000662,4/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000516,Middle_Income,40,32082279,Yes,Bathroom,B001:1,18000000,Yes,Completed,4,Q2,2024
+TXN0000000663,12/9/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000517,Middle_Income,50,35160281,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000665,3/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000518,Affluent,57,75624104,Yes,Bathroom,B001:2,36000000,Yes,Completed,3,Q1,2024
+TXN0000000666,5/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000519,Middle_Income,42,31755796,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000667,12/31/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000520,Middle_Income,50,49732244,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000668,9/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000521,Budget_Conscious,37,9945366,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000669,10/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000522,Middle_Income,50,45894233,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000671,2/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000524,Budget_Conscious,33,14677102,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000675,12/7/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000526,Affluent,43,144812063,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000677,12/26/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000527,Middle_Income,38,30177305,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000678,3/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000486,Budget_Conscious,40,14502143,No,,,0,No,Not Converted,3,Q1,2024
+TXN0000000679,2/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000528,Middle_Income,39,42772114,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000680,6/12/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000529,Affluent,40,109401906,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000682,11/28/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000531,Middle_Income,45,36548004,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000683,10/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000532,Affluent,51,137074691,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000685,7/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000312,Young_Family,30,21511121,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000687,8/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000535,Middle_Income,42,36755363,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000688,6/12/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000536,Middle_Income,46,40244100,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000690,3/26/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000538,Middle_Income,48,30464096,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000691,4/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000539,Middle_Income,46,28985127,No,,,0,No,Not Converted,4,Q2,2024
+TXN0000000692,6/19/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000540,Young_Family,30,20087859,Yes,Kitchen,K007:2,1600000,Yes,Completed,6,Q2,2024
+TXN0000000693,5/15/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000541,Young_Family,26,29603334,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000694,5/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000542,Affluent,44,68592146,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000696,10/23/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000026,Young_Family,28,27039534,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000697,9/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000544,Middle_Income,41,40966396,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000703,2/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000240,Young_Family,25,27818627,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000704,7/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000417,Middle_Income,41,42446704,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000706,9/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000547,Young_Family,25,16009569,No,,,0,No,Not Converted,9,Q3,2024
+TXN0000000707,10/9/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000548,Young_Family,29,15763107,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000708,7/23/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000549,Budget_Conscious,28,13120786,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000709,11/9/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000550,Budget_Conscious,36,13029085,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000710,11/19/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000551,Young_Family,32,27792044,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000714,5/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000180,Young_Family,28,23376888,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000720,8/15/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000560,Young_Family,25,21331639,Yes,Kitchen,K008:1,7500000,Yes,Completed,8,Q3,2024
+TXN0000000722,4/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000562,Affluent,59,63593293,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000724,5/7/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000564,Middle_Income,42,29619529,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000725,10/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000565,Affluent,57,69545414,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000726,11/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000520,Middle_Income,50,49732244,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000728,3/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000044,Affluent,53,122238741,No,,,0,No,Not Converted,3,Q1,2024
+TXN0000000730,1/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000203,Middle_Income,45,43785413,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000734,10/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000194,Budget_Conscious,31,14164572,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000736,2/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000571,Affluent,56,100233144,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000737,5/9/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000572,Middle_Income,43,44501389,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000740,5/24/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000575,Young_Family,27,22410303,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000742,11/30/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000142,Affluent,46,126790955,No,,,0,No,Not Converted,11,Q4,2024
+TXN0000000743,2/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000576,Budget_Conscious,22,11959456,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000744,6/12/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000577,Middle_Income,49,49243424,No,,,0,No,Not Converted,6,Q2,2024
+TXN0000000745,12/15/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000578,Middle_Income,35,37572851,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000749,12/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000204,Middle_Income,41,40085234,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000750,6/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000531,Middle_Income,45,36548004,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000752,11/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000583,Middle_Income,44,44712958,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000753,2/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000337,Affluent,49,112243750,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000757,1/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000334,Middle_Income,46,37249984,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000758,4/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000587,Young_Family,35,27578485,Yes,Storage,S004:1|S001:1,1300000,Yes,Completed,4,Q2,2024
+TXN0000000762,9/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000591,Young_Family,28,19189267,Yes,Kitchen,K007:1,800000,Yes,Completed,9,Q3,2024
+TXN0000000764,10/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000555,Affluent,48,75749878,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000766,1/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000594,Young_Family,31,20058905,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000767,9/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000595,Young_Family,31,26373283,No,,,0,No,Not Converted,9,Q3,2024
+TXN0000000768,11/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000596,Middle_Income,49,37830255,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000771,2/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000598,Middle_Income,35,32684301,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000772,11/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000599,Budget_Conscious,29,13100803,Yes,Storage,S001:1,850000,Yes,Completed,11,Q4,2024
+TXN0000000774,4/23/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000600,Young_Family,28,22113821,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000776,5/8/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000602,Young_Family,26,27731529,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000777,4/19/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000576,Budget_Conscious,22,11959456,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000779,8/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000604,Young_Family,26,21456309,No,,,0,No,Not Converted,8,Q3,2024
+TXN0000000782,1/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000607,Middle_Income,37,42399215,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000783,6/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000608,Middle_Income,44,49626719,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000785,3/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000610,Middle_Income,48,30725535,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000787,10/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000612,Young_Family,26,19917831,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000788,5/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000613,Middle_Income,35,27048715,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000789,1/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000614,Middle_Income,43,41304976,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000791,2/16/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000616,Middle_Income,39,25861692,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000792,5/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000617,Middle_Income,35,46410185,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000794,12/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000618,Budget_Conscious,31,13093343,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000795,11/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000619,Budget_Conscious,36,9409729,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000800,8/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000623,Middle_Income,41,38024002,No,,,0,No,Not Converted,8,Q3,2024
+TXN0000000802,11/12/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000625,Affluent,41,130380354,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000803,5/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000626,Young_Family,25,28593071,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000804,5/14/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000627,Middle_Income,40,25723628,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000805,2/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000628,Young_Family,29,26683255,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000806,12/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000629,Young_Family,34,17307889,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000810,1/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000631,Affluent,42,112233240,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000812,12/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000632,Middle_Income,40,37883555,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000813,12/31/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000633,Budget_Conscious,27,11400158,Yes,Kitchen,K008:1,7500000,Yes,Completed,12,Q4,2024
+TXN0000000814,10/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000634,Young_Family,35,16968404,Yes,Kitchen,K006:1,2800000,Yes,Completed,10,Q4,2024
+TXN0000000815,7/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000635,Young_Family,26,17092406,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000817,6/6/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000046,Young_Family,32,18048907,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000819,10/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000638,Budget_Conscious,24,10132211,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000820,12/14/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000639,Middle_Income,40,39082341,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000825,11/25/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000641,Budget_Conscious,34,12000207,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000828,2/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000644,Affluent,60,60666936,Yes,Bathroom,B001:1,18000000,Yes,Completed,2,Q1,2024
+TXN0000000831,6/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000647,Budget_Conscious,33,9118359,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000834,9/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000650,Middle_Income,38,25172953,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000836,2/9/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000652,Middle_Income,40,42999516,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000841,5/12/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000656,Young_Family,34,17558453,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000842,12/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000657,Young_Family,28,22950602,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000844,6/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000659,Young_Family,28,18720771,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000847,11/16/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000662,Young_Family,27,20556810,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000848,1/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000645,Budget_Conscious,38,14130372,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000849,4/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000560,Young_Family,25,21331639,Yes,,,0,No,Not Converted,4,Q2,2024
+TXN0000000851,3/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000664,Young_Family,33,28268851,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000852,12/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000665,Young_Family,32,26487263,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000853,2/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000666,Middle_Income,40,25120814,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000854,6/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000667,Young_Family,29,26882542,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000855,10/16/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000668,Young_Family,27,19537143,No,Kitchen,K004:1|K005:1|K001:1,11175536.31,Yes,Completed,10,Q4,2024
+TXN0000000856,9/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000669,Young_Family,35,28688902,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000859,5/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000190,Middle_Income,44,33269482,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000861,10/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000540,Young_Family,30,20087859,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000865,3/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000674,Young_Family,25,18802977,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000866,12/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000675,Middle_Income,38,41502760,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000867,9/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000676,Young_Family,26,15727239,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000870,3/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000679,Budget_Conscious,24,10709968,No,,,0,No,Not Converted,3,Q1,2024
+TXN0000000871,12/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000680,Budget_Conscious,32,9159484,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000872,5/19/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000681,Middle_Income,47,27805745,Yes,Bathroom,B002:2|B003:2,21396194.47,Yes,Completed,5,Q2,2024
+TXN0000000874,1/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000683,Middle_Income,48,37471653,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000877,10/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000684,Middle_Income,39,27013292,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000878,3/9/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000685,Middle_Income,43,44195320,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000880,10/19/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000687,Middle_Income,36,37464737,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000883,5/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000688,Young_Family,29,15142249,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000887,12/30/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000691,Affluent,46,131924787,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000890,8/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000693,Middle_Income,44,38453287,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000891,1/18/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000694,Young_Family,32,19409512,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000893,11/16/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000695,Young_Family,35,23977752,No,,,0,No,Not Converted,11,Q4,2024
+TXN0000000894,2/11/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000337,Affluent,49,112243750,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000895,12/20/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000466,Young_Family,31,22115080,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000897,12/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000697,Middle_Income,40,27804858,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000898,6/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000698,Young_Family,27,28934301,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000899,3/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000699,Middle_Income,40,48377040,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000900,11/14/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000681,Middle_Income,47,27805745,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000901,5/26/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000691,Affluent,46,131924787,No,,,0,No,Not Converted,5,Q2,2024
+TXN0000000907,5/30/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000297,Young_Family,27,15670091,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000909,6/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000706,Young_Family,29,20157260,Yes,Kitchen,K007:1,800000,Yes,Completed,6,Q2,2024
+TXN0000000910,6/15/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000707,Affluent,50,72872143,No,,,0,No,Not Converted,6,Q2,2024
+TXN0000000911,10/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000592,Young_Family,35,17816607,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000915,7/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000709,Affluent,52,84960996,No,,,0,No,Not Converted,7,Q3,2024
+TXN0000000916,9/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000269,Middle_Income,41,36514775,No,,,0,No,Not Converted,9,Q3,2024
+TXN0000000918,10/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000711,Budget_Conscious,27,10506138,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000919,5/10/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000712,Budget_Conscious,22,9328657,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000920,6/14/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000374,Young_Family,34,19477211,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000921,12/9/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000713,Budget_Conscious,37,9671325,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000922,2/14/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000714,Budget_Conscious,28,13763455,Yes,,,0,No,Not Converted,2,Q1,2024
+TXN0000000924,8/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000716,Middle_Income,37,40079475,Yes,,,0,No,Not Converted,8,Q3,2024
+TXN0000000925,10/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000717,Budget_Conscious,34,8251154,Yes,Kitchen,K006:1|K002:1,6300000,Yes,Completed,10,Q4,2024
+TXN0000000929,9/7/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000718,Young_Family,34,15356829,Yes,Storage,S004:1,450000,Yes,Completed,9,Q3,2024
+TXN0000000931,7/23/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000719,Affluent,41,102791522,Yes,,,0,No,Not Converted,7,Q3,2024
+TXN0000000933,1/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000720,Affluent,40,142374176,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000935,8/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000722,Affluent,53,135483760,No,,,0,No,Not Converted,8,Q3,2024
+TXN0000000938,1/30/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000214,Young_Family,32,16266952,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000940,12/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000725,Young_Family,35,16712355,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000942,5/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000727,Middle_Income,49,34146564,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000943,2/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000623,Middle_Income,41,38024002,No,,,0,No,Not Converted,2,Q1,2024
+TXN0000000949,4/28/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000731,Young_Family,34,26409282,No,,,0,No,Not Converted,4,Q2,2024
+TXN0000000953,11/26/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000735,Middle_Income,40,33902303,No,,,0,No,Not Converted,11,Q4,2024
+TXN0000000959,3/8/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000739,Middle_Income,43,35134198,Yes,,,0,No,Not Converted,3,Q1,2024
+TXN0000000961,10/5/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000448,Budget_Conscious,39,12256455,Yes,,,0,No,Not Converted,10,Q4,2024
+TXN0000000962,12/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000740,Middle_Income,48,40654906,Yes,Living_Room,L005:1,20436067.55,Yes,Completed,12,Q4,2024
+TXN0000000964,6/14/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000057,Young_Family,30,17005795,Yes,,,0,No,Not Converted,6,Q2,2024
+TXN0000000965,8/2/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000742,Middle_Income,36,29074940,No,,,0,No,Not Converted,8,Q3,2024
+TXN0000000966,5/22/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000743,Young_Family,35,29298477,Yes,Kitchen,K004:1|K001:1,4000000,Yes,Completed,5,Q2,2024
+TXN0000000968,11/28/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000745,Middle_Income,38,39507382,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000969,12/17/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000746,Middle_Income,44,34712297,No,,,0,No,Not Converted,12,Q4,2024
+TXN0000000971,10/28/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000748,Affluent,41,97610634,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000972,5/30/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000749,Young_Family,33,21553588,Yes,,,0,No,Not Converted,5,Q2,2024
+TXN0000000976,1/29/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Facebook Ads,CUST0000753,Affluent,42,58311653,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000977,9/13/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000179,Budget_Conscious,35,8383488,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000978,10/14/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000259,Young_Family,35,16647814,No,,,0,No,Not Converted,10,Q4,2024
+TXN0000000980,1/4/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000755,Affluent,42,95729498,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000981,1/1/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000756,Middle_Income,39,27253337,Yes,,,0,No,Not Converted,1,Q1,2024
+TXN0000000983,12/21/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000758,Middle_Income,40,34665991,Yes,,,0,No,Not Converted,12,Q4,2024
+TXN0000000992,11/3/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Google Ads,CUST0000557,Young_Family,33,22530646,Yes,,,0,No,Not Converted,11,Q4,2024
+TXN0000000996,1/27/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Affiliate,CUST0000211,Middle_Income,37,39732741,No,,,0,No,Not Converted,1,Q1,2024
+TXN0000000998,9/28/2024,DIGITAL_2024,Digital Marketing Campaign Phase 2 + Influencer,Influencer,CUST0000770,Middle_Income,36,28664486,Yes,,,0,No,Not Converted,9,Q3,2024
+TXN0000000003,6/9/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000003,Young_Family,26,16556017,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000007,2/27/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000007,Young_Family,30,21730428,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000009,5/22/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000009,Middle_Income,36,28679214,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000011,1/4/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000011,Budget_Conscious,30,12199220,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000016,2/2/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000016,Affluent,47,87376585,No,,,0,No,Not Converted,2,Q1,2023
+TXN0000000023,3/25/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000023,Middle_Income,45,33749844,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000027,5/14/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000027,Middle_Income,49,43511323,No,,,0,No,Not Converted,5,Q2,2023
+TXN0000000039,1/6/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000039,Affluent,43,107062156,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000040,5/5/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000040,Middle_Income,45,39850299,No,,,0,No,Not Converted,5,Q2,2023
+TXN0000000046,1/28/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000046,Young_Family,32,18048907,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000048,3/12/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000048,Affluent,40,83189803,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000063,6/10/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000063,Young_Family,27,15044891,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000067,1/22/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000067,Budget_Conscious,30,12833910,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000079,2/6/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000079,Middle_Income,44,32633172,No,,,0,No,Not Converted,2,Q1,2023
+TXN0000000086,4/3/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000086,Budget_Conscious,35,9473375,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000091,2/8/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000091,Young_Family,26,18939290,No,,,0,No,Not Converted,2,Q1,2023
+TXN0000000092,6/8/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000092,Affluent,55,132631441,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000096,5/29/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000096,Budget_Conscious,27,8922129,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000097,1/17/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000097,Young_Family,31,23826250,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000098,4/22/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000098,Middle_Income,36,49402225,No,,,0,No,Not Converted,4,Q2,2023
+TXN0000000105,6/8/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000014,Young_Family,34,22099076,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000108,6/11/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000106,Middle_Income,37,26765259,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000120,3/5/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000116,Middle_Income,45,48968452,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000122,2/23/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000117,Affluent,42,94250344,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000131,4/4/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000125,Budget_Conscious,36,10932532,No,,,0,No,Not Converted,4,Q2,2023
+TXN0000000132,3/25/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000120,Budget_Conscious,37,9610656,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000136,5/28/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000046,Young_Family,32,18048907,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000140,2/14/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000128,Affluent,50,91617680,No,,,0,No,Not Converted,2,Q1,2023
+TXN0000000141,2/18/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000129,Affluent,43,99394697,No,,,0,No,Not Converted,2,Q1,2023
+TXN0000000145,5/27/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000133,Affluent,54,54670638,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000146,6/7/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000134,Middle_Income,46,39896130,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000152,3/17/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000138,Young_Family,26,22549319,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000153,5/13/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000139,Middle_Income,36,29166155,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000159,4/19/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000145,Young_Family,29,22542969,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000171,6/27/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000154,Middle_Income,46,47678386,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000175,2/23/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000157,Young_Family,32,16686863,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000179,5/18/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000159,Affluent,46,65119192,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000181,4/8/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000083,Affluent,52,114855088,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000183,6/13/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000162,Middle_Income,44,48162301,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000187,3/1/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000166,Middle_Income,44,49269252,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000193,2/4/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000171,Middle_Income,36,33211915,No,,,0,No,Not Converted,2,Q1,2023
+TXN0000000194,2/27/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000172,Young_Family,28,28686622,No,,,0,No,Not Converted,2,Q1,2023
+TXN0000000195,5/27/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000173,Budget_Conscious,35,10520784,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000196,2/18/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000174,Budget_Conscious,34,14591806,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000198,5/18/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000176,Middle_Income,45,46699847,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000200,1/16/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000031,Young_Family,28,18740036,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000209,3/24/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000184,Middle_Income,36,28137356,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000210,3/26/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000185,Middle_Income,45,43986997,No,,,0,No,Not Converted,3,Q1,2023
+TXN0000000211,2/17/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000186,Budget_Conscious,30,12555271,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000218,1/13/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000192,Young_Family,26,27160861,No,,,0,No,Not Converted,1,Q1,2023
+TXN0000000229,3/29/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000201,Young_Family,27,20843985,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000233,3/6/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000205,Middle_Income,40,37273977,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000239,6/22/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000209,Affluent,55,123782999,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000241,2/3/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000211,Middle_Income,37,39732741,No,,,0,No,Not Converted,2,Q1,2023
+TXN0000000244,5/10/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000038,Affluent,53,134525678,No,,,0,No,Not Converted,5,Q2,2023
+TXN0000000248,1/1/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000217,Budget_Conscious,26,13452571,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000252,6/18/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000220,Middle_Income,39,38814691,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000253,5/7/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000221,Middle_Income,48,35552991,No,,,0,No,Not Converted,5,Q2,2023
+TXN0000000257,2/10/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000224,Budget_Conscious,34,12249757,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000259,6/9/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000225,Middle_Income,37,35407561,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000260,4/29/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000226,Middle_Income,44,47349921,No,,,0,No,Not Converted,4,Q2,2023
+TXN0000000261,6/17/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000227,Middle_Income,43,30602347,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000263,4/16/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000228,Affluent,43,80655922,No,,,0,No,Not Converted,4,Q2,2023
+TXN0000000266,3/12/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000229,Affluent,49,93929586,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000269,5/26/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000060,Young_Family,32,16914064,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000270,3/28/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000231,Middle_Income,47,27510894,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000280,3/31/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000052,Middle_Income,39,39612523,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000286,5/14/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000206,Young_Family,31,24848304,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000288,6/11/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000243,Middle_Income,50,46782875,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000291,4/1/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000246,Affluent,50,109945655,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000292,4/21/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000113,Young_Family,35,23289908,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000295,4/6/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000248,Young_Family,32,26819626,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000296,4/14/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000249,Young_Family,31,26697019,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000297,2/20/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000250,Middle_Income,50,30153623,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000298,4/10/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000075,Affluent,50,75320492,No,,,0,No,Not Converted,4,Q2,2023
+TXN0000000302,3/22/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000253,Middle_Income,36,41847729,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000303,6/21/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000254,Budget_Conscious,26,8357991,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000310,6/12/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000261,Young_Family,31,17275826,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000319,2/6/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000269,Middle_Income,41,36514775,No,,,0,No,Not Converted,2,Q1,2023
+TXN0000000324,3/1/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000087,Budget_Conscious,31,14262593,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000327,6/21/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000149,Middle_Income,36,26520128,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000329,1/23/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000188,Middle_Income,46,26801753,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000331,5/7/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000275,Middle_Income,39,31895265,No,,,0,No,Not Converted,5,Q2,2023
+TXN0000000339,6/13/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000280,Young_Family,32,28459769,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000345,5/2/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000285,Budget_Conscious,22,8861034,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000348,2/16/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000288,Affluent,53,64356130,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000351,5/12/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000290,Young_Family,34,29809179,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000357,2/18/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000295,Budget_Conscious,32,12631556,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000359,6/27/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000021,Young_Family,33,26104357,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000365,1/8/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000110,Middle_Income,48,34714518,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000366,3/15/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000236,Young_Family,30,26513956,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000368,5/2/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000302,Middle_Income,37,44649744,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000369,3/30/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000303,Young_Family,31,21628900,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000371,2/12/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000305,Young_Family,33,24185952,No,,,0,No,Not Converted,2,Q1,2023
+TXN0000000387,5/18/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000294,Young_Family,33,29509632,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000394,3/27/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000321,Young_Family,31,19325249,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000400,3/23/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000325,Middle_Income,47,45601266,No,Bathroom,B002:2|B004:1|B005:1,14700000,Yes,Completed,3,Q1,2023
+TXN0000000406,1/29/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000329,Middle_Income,47,46262161,No,,,0,No,Not Converted,1,Q1,2023
+TXN0000000407,1/10/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000330,Middle_Income,44,28120878,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000416,6/3/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000216,Affluent,50,88063218,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000424,1/27/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000341,Affluent,42,63949034,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000436,4/7/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000351,Middle_Income,50,38056799,No,,,0,No,Not Converted,4,Q2,2023
+TXN0000000444,2/2/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000358,Young_Family,26,15533803,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000447,4/10/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000198,Middle_Income,38,33329249,No,,,0,No,Not Converted,4,Q2,2023
+TXN0000000453,5/22/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000362,Young_Family,28,18908993,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000455,2/27/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000363,Budget_Conscious,35,11494037,No,,,0,No,Not Converted,2,Q1,2023
+TXN0000000462,4/24/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000369,Young_Family,30,18506598,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000464,3/3/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000370,Young_Family,34,19551347,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000472,5/30/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000373,Middle_Income,48,38799319,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000475,5/21/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000210,Middle_Income,49,43332573,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000478,2/10/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000377,Middle_Income,36,31370320,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000480,4/26/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000378,Young_Family,33,17270069,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000482,3/29/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000380,Middle_Income,40,37706346,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000484,5/15/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000130,Middle_Income,43,27771982,No,,,0,No,Not Converted,5,Q2,2023
+TXN0000000485,1/6/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000381,Middle_Income,41,44758940,No,,,0,No,Not Converted,1,Q1,2023
+TXN0000000487,2/7/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000296,Middle_Income,41,49324094,No,,,0,No,Not Converted,2,Q1,2023
+TXN0000000490,4/22/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000384,Middle_Income,37,41229036,No,,,0,No,Not Converted,4,Q2,2023
+TXN0000000497,6/19/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000388,Middle_Income,38,35344207,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000499,4/5/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000248,Young_Family,32,26819626,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000516,2/1/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000402,Young_Family,31,25489355,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000518,5/28/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000404,Middle_Income,48,29555878,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000521,3/23/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000407,Young_Family,29,22800337,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000528,4/29/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000414,Young_Family,32,20056101,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000529,5/29/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000415,Middle_Income,44,40059921,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000532,1/13/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000418,Middle_Income,49,36794933,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000533,2/28/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000419,Budget_Conscious,28,13028005,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000536,3/3/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000422,Young_Family,27,22391619,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000541,6/30/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000426,Middle_Income,41,35028424,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000542,5/24/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000304,Affluent,49,135100169,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000551,6/28/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000093,Affluent,51,123076970,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000554,2/14/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000433,Young_Family,28,22292580,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000555,6/30/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000264,Middle_Income,35,40908062,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000558,4/24/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000436,Affluent,45,96113991,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000563,4/3/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000438,Young_Family,27,26799491,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000566,4/24/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000441,Middle_Income,36,37266532,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000572,3/6/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000445,Young_Family,33,25815801,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000589,3/10/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000455,Middle_Income,50,43977534,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000590,1/18/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000030,Affluent,47,85810056,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000591,2/24/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000456,Young_Family,30,15817300,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000593,5/28/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000458,Young_Family,30,28066227,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000595,5/15/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000460,Budget_Conscious,31,13796953,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000596,5/2/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000461,Young_Family,27,26543515,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000597,4/25/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000462,Young_Family,31,15713315,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000600,6/25/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000465,Budget_Conscious,25,9795291,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000601,4/20/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000466,Young_Family,31,22115080,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000602,4/23/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000467,Middle_Income,46,48646845,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000611,2/6/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000475,Young_Family,29,29842806,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000612,4/23/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000476,Middle_Income,50,40968925,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000617,4/11/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000346,Middle_Income,47,33385122,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000626,6/30/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000370,Young_Family,34,19551347,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000643,5/30/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000499,Young_Family,28,25362954,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000650,6/22/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000505,Middle_Income,41,44580601,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000652,6/7/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000507,Young_Family,35,23050632,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000660,4/7/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000515,Middle_Income,43,36927179,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000672,5/13/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000504,Young_Family,32,15684371,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000673,2/18/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000525,Budget_Conscious,30,10995101,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000676,4/15/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000108,Middle_Income,36,32399370,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000681,6/18/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000530,Middle_Income,36,47151836,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000684,5/10/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000533,Middle_Income,41,28114507,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000689,5/14/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000537,Middle_Income,46,47710392,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000698,1/20/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000455,Middle_Income,50,43977534,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000699,1/24/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000025,Affluent,59,137775215,No,,,0,No,Not Converted,1,Q1,2023
+TXN0000000700,4/12/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000545,Middle_Income,40,33574986,No,,,0,No,Not Converted,4,Q2,2023
+TXN0000000702,5/4/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000243,Middle_Income,50,46782875,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000705,5/26/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000546,Middle_Income,42,43036702,No,,,0,No,Not Converted,5,Q2,2023
+TXN0000000713,2/7/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000554,Young_Family,34,18507886,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000721,2/27/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000561,Middle_Income,47,38478247,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000723,4/16/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000563,Young_Family,34,28244209,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000732,4/24/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000468,Middle_Income,49,32579054,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000733,3/8/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000569,Young_Family,27,28336177,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000747,6/7/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000580,Budget_Conscious,40,13283475,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000751,4/24/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000582,Young_Family,26,21526217,No,,,0,No,Not Converted,4,Q2,2023
+TXN0000000756,6/11/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000586,Young_Family,29,26184647,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000759,3/11/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000588,Young_Family,32,17353101,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000761,2/5/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000590,Affluent,54,143515177,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000763,3/6/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000592,Young_Family,35,17816607,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000769,5/8/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000597,Young_Family,28,25397951,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000773,5/25/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000178,Middle_Income,46,35348934,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000786,4/23/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000611,Middle_Income,40,31742456,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000796,6/24/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000620,Affluent,42,64155900,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000799,3/31/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000622,Young_Family,34,18156740,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000801,1/10/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000624,Middle_Income,39,34959745,No,,,0,No,Not Converted,1,Q1,2023
+TXN0000000808,6/22/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000486,Budget_Conscious,40,14502143,No,,,0,No,Not Converted,6,Q2,2023
+TXN0000000809,6/2/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000630,Middle_Income,36,28986351,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000811,5/3/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000522,Middle_Income,50,45894233,No,,,0,No,Not Converted,5,Q2,2023
+TXN0000000816,2/17/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000636,Budget_Conscious,31,13529414,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000823,4/18/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000540,Young_Family,30,20087859,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000826,5/27/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000642,Middle_Income,36,49341031,No,,,0,No,Not Converted,5,Q2,2023
+TXN0000000829,1/11/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000645,Budget_Conscious,38,14130372,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000830,1/8/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000646,Middle_Income,46,33194872,No,,,0,No,Not Converted,1,Q1,2023
+TXN0000000832,4/26/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000648,Young_Family,33,29273670,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000833,1/3/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000649,Middle_Income,41,35228055,No,,,0,No,Not Converted,1,Q1,2023
+TXN0000000839,5/11/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000654,Young_Family,31,23419789,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000840,5/10/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000655,Young_Family,35,18967894,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000843,5/16/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000658,Middle_Income,41,29905964,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000850,2/14/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000663,Young_Family,29,29958341,No,,,0,No,Not Converted,2,Q1,2023
+TXN0000000857,1/17/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000670,Middle_Income,38,49246506,No,,,0,No,Not Converted,1,Q1,2023
+TXN0000000860,1/22/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000671,Young_Family,31,26532101,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000862,4/23/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000672,Affluent,60,55870689,Yes,Living_Room,L005:2,44000000,Yes,Completed,4,Q2,2023
+TXN0000000868,6/3/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000677,Affluent,59,88521233,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000869,1/3/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000678,Affluent,60,69674854,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000875,1/31/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000251,Young_Family,31,18101792,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000879,5/9/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000686,Middle_Income,36,32345280,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000885,2/8/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000475,Young_Family,29,29842806,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000886,6/14/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000690,Budget_Conscious,38,14447787,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000892,1/9/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000385,Budget_Conscious,26,13153037,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000896,2/2/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000696,Budget_Conscious,23,14782471,Yes,,,0,No,Not Converted,2,Q1,2023
+TXN0000000902,5/9/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000700,Middle_Income,38,26224266,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000904,5/8/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000702,Middle_Income,49,38893337,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000905,6/30/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000703,Middle_Income,40,43212100,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000906,4/12/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000704,Budget_Conscious,25,8751937,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000908,4/28/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000705,Young_Family,26,20882321,No,,,0,No,Not Converted,4,Q2,2023
+TXN0000000914,1/26/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000465,Budget_Conscious,25,9795291,No,,,0,No,Not Converted,1,Q1,2023
+TXN0000000926,1/12/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000582,Young_Family,26,21526217,No,,,0,No,Not Converted,1,Q1,2023
+TXN0000000930,1/17/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000426,Middle_Income,41,35028424,No,,,0,No,Not Converted,1,Q1,2023
+TXN0000000932,4/16/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000011,Budget_Conscious,30,12199220,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000939,5/14/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000724,Young_Family,32,29560254,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000941,1/30/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000726,Middle_Income,46,33911343,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000944,4/24/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000037,Middle_Income,42,47575276,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000947,3/13/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000730,Young_Family,32,17379573,No,,,0,No,Not Converted,3,Q1,2023
+TXN0000000958,5/27/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000738,Budget_Conscious,40,8677111,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000960,5/23/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000139,Middle_Income,36,29166155,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000967,1/26/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000744,Affluent,41,66349251,Yes,,,0,No,Not Converted,1,Q1,2023
+TXN0000000970,4/20/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000747,Middle_Income,39,25938539,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000973,5/24/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000750,Young_Family,29,21609027,Yes,,,0,No,Not Converted,5,Q2,2023
+TXN0000000975,6/12/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000752,Young_Family,32,26397136,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000979,6/15/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000754,Middle_Income,41,27886295,Yes,,,0,No,Not Converted,6,Q2,2023
+TXN0000000984,4/24/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000759,Middle_Income,43,46918828,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000985,3/2/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000760,Young_Family,30,27706136,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000986,3/14/2023,TRAD_TV_2023H1,Traditional TV Campaign,TV,CUST0000761,Budget_Conscious,24,12625690,Yes,,,0,No,Not Converted,3,Q1,2023
+TXN0000000988,1/19/2023,TRAD_TV_2023H1,Traditional TV Campaign,Billboard,CUST0000387,Middle_Income,46,27221740,No,,,0,No,Not Converted,1,Q1,2023
+TXN0000000989,4/29/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000763,Middle_Income,46,36804083,Yes,,,0,No,Not Converted,4,Q2,2023
+TXN0000000995,4/27/2023,TRAD_TV_2023H1,Traditional TV Campaign,Newspaper,CUST0000768,Young_Family,29,19663517,Yes,,,0,No,Not Converted,4,Q2,2023
